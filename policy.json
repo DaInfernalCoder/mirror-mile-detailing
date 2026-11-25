@@ -1,0 +1,70 @@
+{
+  "config": {
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "headers": [
+      {
+        "source": "/assets/(.*)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      },
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          }
+        ]
+      }
+    ]
+  },
+  "domains": [
+    {
+      "name": "www.mirrormile.shop",
+      "apexName": "mirrormile.shop",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    },
+    {
+      "name": "mirrormile.shop",
+      "apexName": "mirrormile.shop",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    }
+  ],
+  "files": [
+    "/assets/favicon.svg",
+    "/assets/fonts/archivo-black.ttf",
+    "/assets/fonts/dm-mono-400.ttf",
+    "/assets/fonts/dm-mono-500.ttf",
+    "/assets/fonts/instrument-sans-400.ttf",
+    "/assets/fonts/instrument-sans-500.ttf",
+    "/assets/fonts/instrument-sans-600.ttf",
+    "/assets/fonts/instrument-sans-700.ttf",
+    "/assets/images/clean-cabin.webp",
+    "/assets/images/exterior-polish.webp",
+    "/assets/images/hero-mobile-wash.webp",
+    "/assets/images/interior-wipe.webp",
+    "/assets/images/machine-polish.webp",
+    "/assets/images/precision-interior.webp",
+    "/assets/images/seat-extraction.webp",
+    "/assets/images/wheel-rinse.webp",
+    "/assets/logo.svg",
+    "/index.html",
+    "/robots.txt",
+    "/script.js",
+    "/sitemap.xml",
+    "/styles.css"
+  ]
+}

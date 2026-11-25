@@ -1,0 +1,16 @@
+.git
+.assetsignore
+wrangler.json
+worker.mjs
+policy.json
+.vercel
+node_modules
+.wrangler
+/vercel.json
+/SOURCES.md
+/README.md
+/.gitignore
+/scripts/upsert_registry.py
+/scripts/preflight_site.py
+/scripts/visual_qa.mjs
+/scripts/check_live.py

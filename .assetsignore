@@ -14,3 +14,4 @@ node_modules
 /scripts/preflight_site.py
 /scripts/visual_qa.mjs
 /scripts/check_live.py
+.github

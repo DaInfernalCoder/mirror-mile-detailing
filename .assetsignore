@@ -15,3 +15,4 @@ node_modules
 /scripts/visual_qa.mjs
 /scripts/check_live.py
 .github
+markdown.mjs
